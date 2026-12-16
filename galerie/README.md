@@ -1,3 +1,5 @@
+[**Ouvrir la galerie interactive**](https://astrowareconception.github.io/Sillage/galerie/)
+
 [← Sillage](../README.md) · [Vidéos](../films/README.md) · [Espace presse](../medias/README.md)
 
 # Une semaine à Cap Serein en 100 captures

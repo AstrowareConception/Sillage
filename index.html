@@ -1,59 +1,252 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sillage · À la tête d’Écluse Noire</title>
-<meta name="description" content="Deux voitures, huit dimanches, un titre. Suivez une semaine à la tête d’Écluse Noire dans Sillage, jeu de gestion d’écurie sur navigateur.">
-<meta name="theme-color" content="#06131e"><link rel="icon" href="galerie/Ressources/Symbole.svg">
-<style>@font-face{font-family:Course;src:url(galerie/Ressources/Course.woff2)}
-@font-face{font-family:Titre;src:url(galerie/Ressources/Titre.woff2)}
-@font-face{font-family:Chrono;src:url(galerie/Ressources/Chrono.woff2)}
-@font-face{font-family:Gras;src:url(galerie/Ressources/Gras.woff2)}
-@font-face{font-family:Texte;src:url(galerie/Ressources/Texte.woff2)}
+<title>Sillage · Jeu de gestion d’écurie sur navigateur</title>
+<meta name="description" content="Deux voitures. Huit dimanches. Un titre. Dirigez Écluse Noire, du premier message du lundi au drapeau à damier. Découvrez une semaine de Grand Prix en vidéo et en 100 captures.">
+<link rel="canonical" href="https://astrowareconception.github.io/Sillage/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sillage">
+<meta property="og:url" content="https://astrowareconception.github.io/Sillage/">
+<meta property="og:title" content="Sillage · Jeu de gestion d’écurie sur navigateur">
+<meta property="og:description" content="Deux voitures. Huit dimanches. Un titre. Dirigez Écluse Noire, du premier message du lundi au drapeau à damier. Découvrez une semaine de Grand Prix en vidéo et en 100 captures.">
+<meta property="og:image" content="https://astrowareconception.github.io/Sillage/medias/Sillage-partage.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sillage, deux voitures, huit dimanches, un titre. La monoplace ivoire d’Écluse Noire.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sillage · Jeu de gestion d’écurie sur navigateur"><meta name="twitter:description" content="Deux voitures. Huit dimanches. Un titre. Dirigez Écluse Noire, du premier message du lundi au drapeau à damier. Découvrez une semaine de Grand Prix en vidéo et en 100 captures.">
+<meta name="twitter:image" content="https://astrowareconception.github.io/Sillage/medias/Sillage-partage.jpg">
+<meta name="theme-color" content="#06131e">
+<link rel="icon" href="galerie/Ressources/Symbole.svg">
+<link rel="preload" href="galerie/Ressources/Garage.jpg" as="image">
+<style>@font-face{font-display:swap;font-family:Course;src:url(galerie/Ressources/Course.woff2)}
+@font-face{font-display:swap;font-family:Titre;src:url(galerie/Ressources/Titre.woff2)}
+@font-face{font-display:swap;font-family:Chrono;src:url(galerie/Ressources/Chrono.woff2)}
+@font-face{font-display:swap;font-family:Gras;src:url(galerie/Ressources/Gras.woff2)}
+@font-face{font-display:swap;font-family:Texte;src:url(galerie/Ressources/Texte.woff2)}
 
-*{box-sizing:border-box}body{margin:0;background:#06131e;color:#f7fafb;font:16px/1.53 Texte,sans-serif;--mint:#66e5cd;--muted:#b6cbd7;--line:#294151;--red:#ff613e;color-scheme:dark}a{color:inherit;text-decoration:none}a:hover{color:var(--mint)}a:focus-visible,button:focus-visible{outline:3px solid #ffc066;outline-offset:3px}button{cursor:pointer;color:inherit;font:inherit;border:0;padding:0;background:none}h1,h2,h3,p{margin:0;font-weight:400}.wrap{width:min(92%,1450px);margin:auto}header,footer{background:#07141e;border-bottom:1px solid var(--line)}.bar,.inline,.meta,.tag{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.bar,.meta{justify-content:space-between}.bar{min-height:74px;font:16px Gras;gap:12px}.bar img{display:block;width:190px}.bar nav{display:flex;gap:26px}.hero{background:linear-gradient(90deg,#06131e 16%,#06131eec 31%,#06131e4d 62%,transparent 86%),linear-gradient(0deg,#06131e,transparent 28%),url(galerie/Ressources/Garage.jpg) 100% 52% / 77% auto no-repeat}.hero .wrap{padding:clamp(48px,5.5vw,99px) 0}
-.tag,.mini,time,.dim{font:14px Chrono;text-transform:uppercase;letter-spacing:1px}.tag{gap:12px}.tag:before{content:'';display:block;width:32px;height:7px;transform:skew(-22deg);background:var(--red)}
-h1{font:clamp(70px,7vw,118px)/.93 Course;text-transform:uppercase;letter-spacing:-.02em;margin:19px 0 23px -3px}em{color:var(--mint);font-style:normal}.hero p{max-width:min(48%,534px);font-size:clamp(17px,1.3vw,20px);color:#e1ebee}.hero .inline{margin-top:24px;gap:12px}.cta,.ghost{font:16px Gras;padding:13px 20px;display:inline-flex;align-items:center;gap:11px;border-radius:4px}.cta{background:var(--mint);color:#051520}.cta:hover{background:#abfbea;color:#051520}.cta:before{content:'';border:7px solid transparent;border-left:11px solid;margin-right:-5px}.ghost{border:1px solid #557181;background:#0b1c29}.ghost:hover{border-color:var(--mint);color:var(--mint)}section{padding:35px 0 52px;border-bottom:1px solid var(--line)}section .meta{gap:12px;margin:12px 0 23px}h2{font:clamp(34px,3.8vw,56px)/1.07 Course;letter-spacing:-.012em}
-.meta a,.media a{color:var(--mint);font:16px Gras}.meta a:hover,.media a:hover{text-decoration:underline}.screen{display:grid;grid-template-columns:2.32fr 1fr;gap:18px;align-items:start}.left{min-width:0}video{display:block;background:#03090e;width:100%;aspect-ratio:16/9;object-fit:contain;max-height:76vh;border-radius:6px;border:1px solid var(--line)}.controls{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:12px}.controls button{font:16px Gras;border:1px solid var(--line);border-radius:4px;padding:13px 4px;background:#102433}
-button[aria-pressed=true]{color:var(--mint)!important;background:#163946!important;border-color:var(--mint)!important}.dim{font-size:12px;color:var(--muted)}.mini{color:var(--mint)}.episodes{display:grid;gap:6px;margin-top:8px}.episodes button{display:grid;grid-template-columns:30px 1fr auto;gap:8px;align-items:center;text-align:left;background:#10212f;border:1px solid var(--line);border-radius:4px;padding:10px 12px}.episodes b{font:17px Titre;letter-spacing:.3px;text-transform:uppercase}.episodes small{display:block;color:var(--muted);font:13px Texte;margin-top:2px}.episodes button:hover,.controls button:hover{border-color:var(--mint)}time{color:var(--muted);font-size:12px}.info{margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:15px}.info a{font:14px Gras;color:var(--mint);white-space:nowrap}h3{font:25px Titre}p.muted,.info p{color:var(--muted);font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.tile{background:#102231;border:1px solid var(--line);overflow:hidden;border-radius:5px}.tile img{display:block;width:100%;height:auto}.tile p{padding:13px 15px;font:16px Gras}.tile:hover{border-color:var(--mint)}
-.media{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.media img{display:block;width:100%}.media p{margin-bottom:20px}.media .inline{gap:12px 21px}.media h3{margin:19px 0 10px}.media .tag{margin-bottom:12px}.media h2{margin-bottom:14px}footer{padding:26px 0 30px;color:var(--muted);font:15px Texte}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
-@media(max-width:1110px){.hero{background-size:cover,cover,auto 100%}.hero p{max-width:60%}.screen{grid-template-columns:1fr}.episodes{grid-template-columns:repeat(2,minmax(0,1fr))}.episodes button{padding:10px}.controls{margin-top:8px}.media{gap:20px}}
-@media(max-width:740px){.bar{padding:14px 0}.bar nav{gap:14px;font-size:14px}.bar img{width:142px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.tile p{font-size:14px;padding:10px}.hero{background:linear-gradient(0deg,#06131e 12%,#06131ed9 56%,transparent 100%),url(galerie/Ressources/Garage.jpg) 58% 0 / auto 70% no-repeat}.hero .wrap{padding:145px 0 16px}.hero p{max-width:510px;font-size:16px}.cta,.ghost{font-size:14px;padding:12px}.hero .inline{gap:6px}.tag{font-size:11px}.tag:before{width:22px;height:5px}h1{font-size:clamp(48px,11vw,73px)}.media,.episodes{grid-template-columns:1fr}.info{align-items:flex-start;flex-wrap:wrap;gap:7px}section{padding:32px 0}.media img{max-width:420px}.media .tag{margin-top:6px}h3{font-size:22px}}
+
+:root{color-scheme:dark;--mint:#69e6cf;--muted:#b3c9d6;--line:#294151;--red:#ff613e;--ink:#07131e}
+*{box-sizing:border-box}
+body{margin:0;background:#07131e;color:#f7fafb;font:16px/1.53 Texte,sans-serif}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;color:inherit;font:inherit;border:0;padding:0;background:none}
+a,button{transition:color .16s,background .16s,border-color .16s}
+a:hover,button:hover{color:var(--mint)}
+a:focus-visible,button:focus-visible{outline:3px solid #ffc066;outline-offset:3px}
+h1,h2,h3,p{margin:0;font-weight:400}
+.wrap{width:min(90%,1440px);margin:auto}
+header,footer{background:#07141e;border-bottom:1px solid var(--line)}
+.bar,.inline,.meta,.tag,header nav,.ghost,.cta,#share,.meta a,.meta button,.signature,.story strong,.tile p,.media a,.info a,footer .wrap,footer a{display:flex;align-items:center}
+.bar{min-height:74px;font:16px Gras;gap:clamp(22px,3vw,60px)}
+.brand img{display:block;width:182px;height:auto}
+.bar nav{margin-left:auto;gap:clamp(20px,2.4vw,47px)}
+#share,.ghost{border:1px solid #526976;border-radius:4px;padding:10px 18px;font:15px Gras;gap:11px;background:#0b1c29}
+#share:hover,.ghost:hover{border-color:var(--mint)}
+#share svg{color:var(--mint);width:18px}
+.hero{background:linear-gradient(90deg,#05111b 12%,#05111bef 26%,#05111bb5 43%,#05111b0a 70%),linear-gradient(0deg,#05111bd9,transparent 23%),url(galerie/Ressources/Garage.jpg) 100% 52% / 78% auto no-repeat;position:relative;border-bottom:1px solid #284151}
+.hero .wrap{position:relative;padding:clamp(50px,5vw,99px) 0}
+.tag,.mini,time,.dim,.signature small,.picture span,.copy small{font:14px Chrono;text-transform:uppercase;letter-spacing:1px}
+.tag{gap:13px;font:18px Titre;letter-spacing:1.55px}
+.tag:before{content:'';display:block;width:30px;height:7px;transform:skew(-22deg);background:var(--red)}
+h1{font:clamp(73px,7vw,118px)/.93 Course;text-transform:uppercase;letter-spacing:-.02em;margin:19px 0 23px -3px}
+em{color:var(--mint);font-style:normal}
+.hero p{max-width:min(44%,510px);font-size:clamp(16px,1.27vw,20px);color:#e1ebee;text-wrap:pretty}
+.inline{gap:13px;flex-wrap:wrap}
+.hero .inline{margin-top:27px}
+.cta,.hero .ghost{font:16px Gras;min-height:50px;padding:11px 20px;gap:12px;border-radius:4px}
+.cta{background:var(--mint);color:#051520}
+.cta:hover{background:#aafaea;color:#051520}
+.cta svg{width:18px}
+.hero time{font:14px Chrono;letter-spacing:0;border-left:1px solid #728795;padding-left:13px}
+.cta time{border-color:#388f82}
+.signature{position:absolute;bottom:32px;right:0;font:22px Titre;gap:12px;text-align:right;line-height:1;text-transform:uppercase;text-shadow:0 2px 6px #030c14}
+.signature small{display:block;margin-top:5px;font-size:12px;color:#e3edf3}
+.signature img{border-radius:8px}
+section{padding:clamp(43px,4.2vw,72px) 0;border-bottom:1px solid var(--line)}
+section .tag{font-size:15px;color:var(--mint)}
+section .tag:before{width:22px;height:5px}
+.meta{gap:14px;margin:9px 0 26px;justify-content:space-between;flex-wrap:wrap}
+h2{font:clamp(36px,3.8vw,60px)/1.07 Course;letter-spacing:-.015em}
+.meta a,.meta button,.info a,.media .inline a,.story strong{color:var(--mint);font:16px Gras;gap:9px}
+.meta a:hover,.meta button:hover,.media .inline a:hover,.info a:hover{color:#fff}
+.stories,.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(15px,1.6vw,27px)}
+.story,.tile{min-width:0;background:#102231;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.story{display:flex;flex-direction:column}
+.story:hover,.tile:hover{background:#132a3c;border-color:var(--mint);color:white}
+.picture{position:relative;overflow:hidden;background:#0b1b2b}
+.picture img{display:block;object-fit:cover;aspect-ratio:2.06;object-position:50% 49%;width:100%;height:auto;transition:transform .35s ease}
+.story:nth-child(2) img{object-position:center 21%}
+.story:hover img{transform:scale(1.035)}
+.picture span{position:absolute;left:18px;top:16px;padding:6px 11px;background:#05121ef0;color:white;border-left:3px solid var(--mint);font-size:12px}
+.copy{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:clamp(18px,1.6vw,28px)}
+.copy small,.mini{color:var(--mint);font-size:13px}
+.copy h3{margin:7px 0 10px;font:clamp(27px,2.25vw,38px)/1.12 Titre}
+.copy p{color:#c6d9e3;margin:0 0 21px;font-size:clamp(15px,1.1vw,17px)}
+.story strong{margin-top:auto;font-size:15px}
+.story strong svg,.tile p svg{width:17px}
+.screen{display:grid;grid-template-columns:2.27fr 1fr;gap:23px;align-items:start}
+.left{min-width:0}
+video{display:block;background:#03090e;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;max-height:76vh;border-radius:6px;border:1px solid var(--line)}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:16px}
+.controls button{font:16px Gras;border:1px solid var(--line);border-radius:4px;padding:13px 4px;background:#102433}
+.screen button[aria-pressed=true]{color:var(--mint);background:#163946;border-color:var(--mint)}
+.dim{font-size:12px;color:var(--muted)}
+.episodes{display:grid;gap:6px;margin-top:8px}
+.episodes button{display:grid;grid-template-columns:27px 1fr auto;gap:8px;align-items:center;text-align:left;background:#10212f;border:1px solid var(--line);border-radius:4px;padding:10px 12px}
+.episodes b{font:17px Titre;letter-spacing:.3px;text-transform:uppercase}
+.episodes small{display:block;color:var(--muted);font:13px Texte;margin-top:2px}
+.episodes button:hover,.controls button:hover{border-color:var(--mint)}
+.episodes time{color:var(--muted);font-size:12px}
+.info{margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.info a{font-size:14px;white-space:nowrap}
+h3{font:25px Titre}
+p.muted,.info p{color:var(--muted);font-size:15px}
+#error{color:#ffb588;margin-top:10px}
+.tile img,.media img{display:block;width:100%;height:auto}
+.tile p{padding:13px 15px;font:16px Gras;justify-content:space-between;gap:6px}
+.tile p svg{color:var(--mint);flex:none}
+.media{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,4vw,64px);align-items:center}
+.media p{margin-bottom:20px}
+.media .inline{gap:12px 21px}
+.media .inline a{font-size:14px}
+.media a svg{width:16px}
+.media .tag{margin-bottom:12px}
+.media h2{margin-bottom:14px}
+.media .ghost{margin-top:22px;width:max-content}
+footer{padding:26px 0 30px;color:var(--muted);font:15px Texte}
+footer .wrap{gap:20px;flex-wrap:wrap}
+footer span{margin-right:auto}
+footer a{gap:8px}
+footer svg{width:17px;transform:rotate(-90deg)}
+@media(max-width:1110px){
+ .hero{background-size:cover,cover,auto 100%;background-position:center,center,26% center}
+ .hero p{max-width:51%}.screen{grid-template-columns:1fr}.episodes{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .episodes button{padding:10px}.controls{margin-top:6px}
+ .copy h3{font-size:26px}.bar{min-height:68px}.brand img{width:165px}
+}
+@media(min-width:741px) and (max-width:940px){
+ .stories{grid-template-columns:1fr}.story{display:grid;grid-template-columns:36% auto}
+ .picture img{height:100%;position:absolute}.story:nth-child(2) img{object-position:center 14%}
+ .copy p{margin-bottom:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero{background-position:center,center,19% center}.hero p{max-width:58%}
+ .cta,.hero .ghost{padding:10px 14px;font-size:15px}
+ .signature{bottom:59px}.signature img{width:38px;height:38px}
+ .media{grid-template-columns:.9fr 1.1fr}
+}
+@media(max-width:860px){.signature{display:none}}
+@media(max-width:740px){
+ .wrap{width:91%}.bar{min-height:62px;gap:14px}.bar nav{gap:15px;font-size:14px}
+ .brand img{width:142px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .tile p{font-size:14px;padding:11px}.hero{background:linear-gradient(0deg,#05111b 25%,#05111bd9 57%,transparent 87%),url(galerie/Ressources/Garage.jpg) 55% 0 / 100% auto no-repeat}
+ .hero .wrap{padding:39vw 0 36px}.hero p{max-width:530px;font-size:16px}
+ .cta,.hero .ghost{font-size:14px;padding:10px 14px;gap:8px;min-height:46px}.hero time{font-size:13px;padding-left:8px}
+ .hero .inline{gap:9px;margin-top:19px}.tag{font-size:15px;text-shadow:0 1px 5px #06141c;letter-spacing:1px;gap:10px}.tag:before{width:22px;height:5px}
+ h1{font-size:clamp(49px,12.5vw,76px);margin:14px 0 17px}
+ .signature{display:none}.media,.episodes,.stories{grid-template-columns:1fr}
+ .info{align-items:flex-start;flex-wrap:wrap;gap:7px}section{padding:36px 0}.media img{max-width:550px}.media .tag{margin-top:6px}
+ .meta{gap:12px;margin-bottom:19px}.meta button,.meta a{font-size:15px}h3{font-size:22px}
+ #share{padding:8px 10px}#share span{display:none}.story .copy{padding:20px}.copy p{margin-bottom:14px}
+ .picture img{aspect-ratio:2.28}.copy h3{font-size:29px}footer{font-size:14px}
+}
+@media(max-width:570px){
+ .brand img{width:134px}.bar{min-height:60px;gap:12px}.bar nav{font-size:13px;gap:14px}.bar nav a:first-child{display:none}
+ #share{padding:6px;border:0;background:none}.tile p svg{display:none}.tile p{font-size:13px}
+}
+@media(max-width:410px){
+ .wrap{width:92%}.bar nav{gap:10px}.brand img{width:118px}#share{padding:3px}
+ .hero .inline{gap:7px}.cta,.hero .ghost{font-size:13px;padding:10px;gap:7px}
+}
+@media(max-width:360px){.hero .inline{display:grid;grid-template-columns:1fr}.hero button{justify-content:center}.brand img{width:100px}.bar{gap:7px}.bar nav{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#notice:not(:empty){position:fixed;z-index:5;bottom:26px;left:50%;transform:translateX(-50%);border-radius:4px;padding:12px 24px;color:#0a1a24;background:#66e5cd;font:15px Gras;box-shadow:0 6px 24px #020e1baa;white-space:nowrap}
 </style></head>
-<body><header><div class="wrap bar"><img src="galerie/Ressources/Sillage.svg" alt="Sillage"><nav><a href="#films">Vidéos</a><a href="galerie/index.html">Galerie</a><a href="#presse">Presse</a></nav></div></header>
+<body id="accueil"><header><div class="wrap bar">
+<a class="brand" href="#accueil"><img src="galerie/Ressources/Sillage.svg" alt="Sillage" width="190" height="38"></a>
+<nav aria-label="Navigation principale"><a href="#jeu">Le jeu</a><a href="#films">Vidéos</a><a href="galerie/index.html">Galerie</a><a href="#presse">Presse</a></nav>
+<button id="share" aria-label="Partager Sillage"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg><span>Partager</span></button>
+</div></header>
 <main><div class="hero"><div class="wrap">
-<div class="tag">Coupe des Deux Mers &nbsp; / &nbsp; Cap Serein</div>
+<div class="tag">Gestion d’écurie sur navigateur</div>
 <h1>Deux voitures.<br>Huit dimanches.<br><em>Un titre.</em></h1>
-<p>À la tête d’Écluse Noire, vous avez une semaine pour préparer vos deux monoplaces. Dimanche, au tour 12, la voiture de sécurité entre en piste. Votre stand a-t-il prévu le coup ?</p>
-<div class="inline"><button class="cta" data-go="0">Bande-annonce · 1 min</button><button class="ghost" data-go="1">Film · 9 min 39</button></div></div></div>
+<p>Prenez la direction d’Écluse Noire. Recrutez vos ingénieurs, mettez au point les deux monoplaces et préparez vos arrêts. Le dimanche, vos pilotes prennent la piste.</p>
+<div class="inline"><button class="cta" data-go="0"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M6 4l13 8-13 8Z" fill="currentColor"/></svg>Bande-annonce <time>1:00</time></button>
+<button class="ghost" data-go="1">Film complet <time>9:39</time></button></div>
+<div class="signature"><div>Écluse Noire<small>Cap Serein &nbsp; / &nbsp; Manche 05</small></div><img src="galerie/Ressources/ECN.svg" alt="" width="44" height="44"></div>
+</div></div>
 <div class="wrap">
-<section id="films"><div class="tag">Images du prototype 0.8.0</div><div class="meta"><h2>Une semaine de Grand Prix</h2><a href="galerie/index.html">Explorer les 100 captures →</a></div>
-<div class="screen"><div class="left"><video controls playsinline preload="none" poster="galerie/Affiche.jpg" src="films/Sillage_En_60_secondes.mp4" aria-label="Bande-annonce"></video>
-<div class="info"><div><h3 id="now" aria-live="polite">Sept jours en une minute</h3><p id="subtitle">Bande-annonce · 01:00 · HD</p></div><a id="download" href="films/Sillage_En_60_secondes.mp4" download>Télécharger le MP4</a></div></div>
+<section id="jeu"><div class="tag">Le jeu</div>
+<div class="meta"><h2>Tout se joue avant le départ</h2><a href="galerie/index.html">Les 100 captures <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div>
+<div class="stories"><a class="story" href="galerie/index.html#capture-007"><div class="picture"><img src="medias/paddock/bureau.jpg" width="600" height="320" alt=""><span>Lundi</span></div><div class="copy"><small>Le renseignement</small><h3>Un tuyau dans le paddock</h3><p>Un message entre pilotes vous met sur la piste d’Orbe Course. Une mission peut révéler cinq réglages. Elle peut aussi vous coûter une amende.</p><strong>Lire le message <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></strong></div></a><a class="story" href="galerie/index.html#capture-030"><div class="picture"><img src="medias/paddock/runa.jpg" width="600" height="320" alt=""><span>Mercredi</span></div><div class="copy"><small>Les pilotes</small><h3>Le pari de Runa</h3><p>Votre réserviste demande le volant pour les essais de vendredi. Donnez-lui sa chance et Maël devra se qualifier avec les mesures d’une autre pilote.</p><strong>Ouvrir sa demande <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></strong></div></a><a class="story" href="galerie/index.html#capture-042"><div class="picture"><img src="medias/paddock/usine.jpg" width="600" height="320" alt=""><span>Jeudi</span></div><div class="copy"><small>Le développement</small><h3>Un aileron pour deux</h3><p>L’atelier vient de livrer son premier aileron réglable. Vous n’avez qu’un exemplaire avant les essais. Sur quelle voiture le monter ?</p><strong>Entrer au garage <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></strong></div></a></div>
+</section>
+<section id="films"><div class="tag">Images du jeu &nbsp; / &nbsp; Prototype 0.8.0</div><div class="meta"><h2>Une semaine de Grand Prix</h2><button id="copyFilm"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M10 13.8a4.8 4.8 0 0 0 7.3.2l3-3a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7.3 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg> Copier le lien de la vidéo</button></div>
+<div class="screen"><div class="left"><video controls playsinline preload="none" width="1280" height="720" poster="galerie/Affiche.jpg" src="films/Sillage_En_60_secondes.mp4" aria-label="Bande-annonce"><a href="films/Sillage_En_60_secondes.mp4">Télécharger la bande-annonce</a></video>
+<div class="info"><div><h3 id="now" aria-live="polite">Sept jours en une minute</h3><p id="subtitle">Bande-annonce · 01:00 · HD</p></div><a id="download" href="films/Sillage_En_60_secondes.mp4" download><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> Télécharger le MP4</a></div>
+<p id="error" hidden>Lecture indisponible. Vous pouvez télécharger le MP4 pour le regarder sur votre appareil.</p></div>
 <div><div class="controls"><button data-go="0" aria-pressed="true">Bande-annonce</button><button data-go="1" aria-pressed="false">Film complet</button></div>
 <div class="dim">Chapitres · Full HD</div><div class="episodes"><button data-go="2" aria-pressed="false"><span class="mini">01</span><span><b>Lundi</b><small>Un indice chez Orbe Course</small></span><time>01:14</time></button><button data-go="3" aria-pressed="false"><span class="mini">02</span><span><b>Mardi</b><small>Le prix du recrutement</small></span><time>01:05</time></button><button data-go="4" aria-pressed="false"><span class="mini">03</span><span><b>Mercredi</b><small>La presse et les livrées</small></span><time>01:03</time></button><button data-go="5" aria-pressed="false"><span class="mini">04</span><span><b>Jeudi</b><small>Les premiers chronos</small></span><time>01:19</time></button><button data-go="6" aria-pressed="false"><span class="mini">05</span><span><b>Vendredi</b><small>Quarante réglages à affiner</small></span><time>01:30</time></button><button data-go="7" aria-pressed="false"><span class="mini">06</span><span><b>Samedi</b><small>Un tour pour la pole</small></span><time>01:16</time></button><button data-go="8" aria-pressed="false"><span class="mini">07</span><span><b>Dimanche</b><small>Cinquante tours à Cap Serein</small></span><time>02:13</time></button></div></div>
+
 </div></section>
-<section><div class="tag">Des coulisses au muret</div><div class="meta"><h2>Dans la peau du manager</h2><a href="galerie/index.html">Ouvrir la galerie →</a></div>
-<div class="grid"><a class="tile" href="galerie/Captures/001_Lundi_Le_bureau_du_port.png"><img loading="lazy" src="galerie/Ressources/Vignettes/001.jpg" width="700" height="394" alt="Le bureau du port"><p>Le bureau du port</p></a><a class="tile" href="galerie/Captures/010_Lundi_Le_risque_avant_de_signer.png"><img loading="lazy" src="galerie/Ressources/Vignettes/010.jpg" width="700" height="394" alt="Le risque avant de signer"><p>Le risque avant de signer</p></a><a class="tile" href="galerie/Captures/029_Mercredi_Le_Courrier_du_Detroit.png"><img loading="lazy" src="galerie/Ressources/Vignettes/029.jpg" width="700" height="394" alt="Gazette · Le Courrier du Détroit"><p>Gazette · Le Courrier du Détroit</p></a><a class="tile" href="galerie/Captures/034_Mercredi_La_variante_ivoire.png"><img loading="lazy" src="galerie/Ressources/Vignettes/034.jpg" width="700" height="394" alt="Atelier · La variante ivoire"><p>Atelier · La variante ivoire</p></a><a class="tile" href="galerie/Captures/055_Vendredi_L_antiroulis.png"><img loading="lazy" src="galerie/Ressources/Vignettes/055.jpg" width="700" height="394" alt="L’antiroulis"><p>L’antiroulis</p></a><a class="tile" href="galerie/Captures/087_Dimanche_Deux_voitures_au_meme_tour.png"><img loading="lazy" src="galerie/Ressources/Vignettes/087.jpg" width="700" height="394" alt="Stratégie · Conflit dans les stands"><p>Stratégie · Conflit dans les stands</p></a></div>
-</section>
-<section id="presse" class="media"><a href="medias/Sillage-partage.jpg"><img loading="lazy" alt="Sillage, visuel de partage" src="medias/Sillage-partage.jpg"></a><div>
-<div class="tag">Espace presse</div><h2>Présenter Sillage</h2><p>Sillage est un jeu de gestion d’écurie sur navigateur. Au fil de la semaine, vous recrutez, développez la voiture et préparez la stratégie des deux pilotes pour le Grand Prix du dimanche.</p>
-<p class="muted">Démonstration en français, enregistrée sur le prototype local 0.8.0 avec onze écuries adverses simulées. Les inscriptions au championnat en ligne ne sont pas ouvertes.</p>
-<div class="inline"><a href="medias/Sillage-partage.jpg" download>Visuel de partage</a><a href="galerie/Affiche.jpg" download>Affiche</a><a href="medias/Banniere.jpg" download>Bannière</a><a href="galerie/Ressources/Sillage.svg" download>Logo sur fond sombre</a><a href="medias/Sillage-fond-clair.svg" download>Logo sur fond clair</a></div>
+<section id="captures"><div class="tag">Galerie</div><div class="meta"><h2>Des coulisses au muret</h2><a href="galerie/index.html">Explorer les 100 captures <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div>
+<div class="grid"><a class="tile" href="galerie/index.html#capture-001"><img loading="lazy" src="galerie/Ressources/Vignettes/001.jpg" width="700" height="394" alt=""><p>Le bureau du port <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></p></a><a class="tile" href="galerie/index.html#capture-029"><img loading="lazy" src="galerie/Ressources/Vignettes/029.jpg" width="700" height="394" alt=""><p>Le Courrier du Détroit <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></p></a><a class="tile" href="galerie/index.html#capture-034"><img loading="lazy" src="galerie/Ressources/Vignettes/034.jpg" width="700" height="394" alt=""><p>L’atelier de livrée <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></p></a><a class="tile" href="galerie/index.html#capture-055"><img loading="lazy" src="galerie/Ressources/Vignettes/055.jpg" width="700" height="394" alt=""><p>Les 40 réglages <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></p></a><a class="tile" href="galerie/index.html#capture-087"><img loading="lazy" src="galerie/Ressources/Vignettes/087.jpg" width="700" height="394" alt=""><p>La stratégie de course <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></p></a><a class="tile" href="galerie/index.html#capture-092"><img loading="lazy" src="galerie/Ressources/Vignettes/092.jpg" width="700" height="394" alt=""><p>Le direct du Grand Prix <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></p></a></div></section>
+<section id="presse" class="media"><a href="medias/Sillage-partage.jpg"><img loading="lazy" width="1200" height="630" alt="Visuel de partage de Sillage" src="medias/Sillage-partage.jpg"></a><div>
+<div class="tag">Espace presse</div><h2>Présenter Sillage</h2>
+<p>Découvrez la Coupe des Deux Mers, ses douze écuries fictives et ses vingt-quatre pilotes. Au fil des huit manches, les points de vos deux voitures s’additionnent pour le titre constructeur.</p>
+<p class="muted">Cette démonstration en français suit une partie du prototype local 0.8.0 face à onze écuries simulées. Les inscriptions au championnat en ligne ne sont pas encore ouvertes.</p>
+<div class="inline"><a href="medias/Sillage-partage.jpg" download><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Visuel de partage</a><a href="galerie/Affiche.jpg" download><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Affiche du film</a><a href="medias/Banniere.jpg" download><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Bannière</a><a href="galerie/Ressources/Sillage.svg" download><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Logo sur fond sombre</a><a href="medias/Sillage-fond-clair.svg" download><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Logo sur fond clair</a><a href="galerie/Ressources/Symbole.svg" download><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Symbole</a></div>
+<a class="ghost" href="https://github.com/AstrowareConception/Sillage/tree/main/medias">Dossier de presse <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
 </div></section></div></main>
-<footer><div class="wrap"><span>Sillage · Astroware Conception</span><a href="https://github.com/AstrowareConception/Sillage">Vitrine GitHub</a></div></footer>
+<footer><div class="wrap"><span>Sillage · Astroware Conception</span><a href="https://github.com/AstrowareConception/Sillage">GitHub</a><a href="#accueil">Haut de page <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></footer>
+<div role="status" id="notice"></div>
 <script>
 const videos=[["Bande-annonce","Sept jours en une minute","01:00","Sillage_En_60_secondes.mp4"],["Film complet","Une semaine de Grand Prix","09:39","Sillage_Une_semaine_de_Grand_Prix.mp4"],["Lundi","Un indice chez Orbe Course","01:14","jours/01_Lundi.mp4"],["Mardi","Le prix du recrutement","01:05","jours/02_Mardi.mp4"],["Mercredi","La presse et les livrées","01:03","jours/03_Mercredi.mp4"],["Jeudi","Les premiers chronos","01:19","jours/04_Jeudi.mp4"],["Vendredi","Quarante réglages à affiner","01:30","jours/05_Vendredi.mp4"],["Samedi","Un tour pour la pole","01:16","jours/06_Samedi.mp4"],["Dimanche","Cinquante tours à Cap Serein","02:13","jours/07_Dimanche.mp4"]],notes=["Bureau, SMS, rétro-ingénierie et R&D","Contrats, simulateur et infrastructures","Interview, choix de la réserve et atelier","Gazette, aileron et essais libres 1","Rapports, antiroulis et essais libres 2","Dernières corrections et qualifications","Arrêts, météo, course et championnat"];
+
+let statusTimer;
+async function shareLink(url,title,native=false){
+ const notice=document.getElementById('notice');
+ if(native&&navigator.share){
+  try{await navigator.share({title,url});return}catch(err){if(err.name==='AbortError')return}
+ }
+ try{await navigator.clipboard.writeText(url);
+  notice.textContent='Lien copié';clearTimeout(statusTimer);
+  statusTimer=setTimeout(()=>notice.textContent='',2600)
+ }catch{window.prompt('Lien à partager',url)}
+}
+const base='https://astrowareconception.github.io/Sillage/';
+const slugs=['bande-annonce','film','lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche'];
 const v=document.querySelector('video'),choices=document.querySelectorAll('button[data-go]');
 let active=0;
-function select(i){
+function select(i,play,seek=0){
  const [kind,title,clock,path]=videos[i];
- if(active!==i){active=i;v.removeAttribute('poster');v.src='films/'+path;v.setAttribute('aria-label',kind+' · '+title)}
+ if(active!==i||seek){
+  v.pause();active=i;
+  v.poster=i<2?'galerie/Affiche.jpg':'films/affiches/'+path.split('/').pop().replace('.mp4','.jpg');
+  v.src='films/'+path+(seek?'#t='+seek:'');
+  v.setAttribute('aria-label',kind+' · '+title);
+  document.getElementById('error').hidden=true
+ }
  choices.forEach(el=>el.setAttribute('aria-pressed',String(+el.dataset.go===i)));
  document.querySelector('#now').textContent=title;
  document.querySelector('#subtitle').textContent=(i>1?kind+' · '+notes[i-2]+' · '+clock+' · Full HD':kind+' · '+clock+' · HD');
- document.querySelector('#download').href=v.src;
- v.play().catch(()=>{});
+ document.querySelector('#download').href='films/'+path;
+ if(play)v.play().catch(()=>{});
 }
-choices.forEach(el=>el.addEventListener('click',()=>{select(+el.dataset.go);v.scrollIntoView({block:'center'})}))
-v.addEventListener('ended',()=>{if(active>=2&&active<8)select(active+1)})
+function fromLink(){
+ let [slug,sec]=location.hash.slice(1).split('-t=');
+ const i=slugs.indexOf(slug);if(i<0)return;
+ const t=(i===1&&/^\d+(?:\.\d{1,2})?$/.test(sec)&&+sec<579)?Number(sec):0;
+ select(i,false,t);if(t){v.removeAttribute("poster");v.preload='metadata';v.load()}
+ document.getElementById('films').scrollIntoView()
+}
+function start(i){
+ select(i,true);
+ try{history.replaceState(null,'','#'+slugs[i])}catch{}
+ v.scrollIntoView({block:'center'})
+}
+choices.forEach(el=>el.addEventListener('click',()=>start(+el.dataset.go)))
+v.addEventListener('ended',()=>{if(active>=2&&active<8)start(active+1)})
+v.addEventListener('error',()=>document.getElementById('error').hidden=false)
+document.getElementById('share').onclick=()=>shareLink(base,'Sillage · Deux voitures. Huit dimanches. Un titre.',true)
+document.getElementById('copyFilm').onclick=()=>shareLink(base+'#'+slugs[active],videos[active][1])
+window.addEventListener('hashchange',fromLink);fromLink()
 </script></body></html>

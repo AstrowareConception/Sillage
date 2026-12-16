@@ -1,4 +1,6 @@
-![Sillage — Deux voitures. Huit dimanches. Un titre. Jeu de gestion d’écurie sur navigateur.](medias/Banniere.jpg)
+[**Ouvrir la vitrine de Sillage**](https://astrowareconception.github.io/Sillage/) · [Voir le film](https://astrowareconception.github.io/Sillage/#film) · [Feuilleter la galerie](https://astrowareconception.github.io/Sillage/galerie/)
+
+[![Sillage — Deux voitures. Huit dimanches. Un titre. Jeu de gestion d’écurie sur navigateur.](medias/Banniere.jpg)](https://astrowareconception.github.io/Sillage/)
 
 <p align="center">
   <strong><a href="https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/Sillage_En_60_secondes.mp4">Bande-annonce · 60 s</a>　 /　 <a href="https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/Sillage_Une_semaine_de_Grand_Prix.mp4">Film · 9 min 39</a>　 /　 <a href="galerie/README.md">100 captures</a>　 /　 <a href="medias/README.md">Espace presse</a></strong>

@@ -1,3 +1,5 @@
+[**Visionner les vidéos dans le navigateur**](https://astrowareconception.github.io/Sillage/#films)
+
 [← Sillage](../README.md) · [Galerie](../galerie/README.md) · [Espace presse](../medias/README.md)
 
 # Une semaine de Grand Prix

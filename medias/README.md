@@ -1,3 +1,5 @@
+[**Site officiel de Sillage**](https://astrowareconception.github.io/Sillage/)
+
 [← Sillage](../README.md) · [100 captures](../galerie/README.md) · [Vidéos](../films/README.md)
 
 # Espace presse
@@ -20,7 +22,7 @@ Sillage est un jeu de gestion d’écurie sur navigateur où quelques minutes de
 
 > Deux voitures, huit dimanches, un titre. Quel risque prendriez-vous pour gagner quelques dixièmes ? Découvrez une semaine chez Écluse Noire dans Sillage, un jeu de gestion d’écurie sur navigateur en développement.
 >
-> https://github.com/AstrowareConception/Sillage
+> https://astrowareconception.github.io/Sillage/
 
 ## Repères
 
