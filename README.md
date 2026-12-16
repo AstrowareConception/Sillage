@@ -1,7 +1,7 @@
-# Sillage
+# Sillage · Une semaine de Grand Prix
 
-**Deux voitures, huit dimanches, un titre à aller chercher.**
+**100 captures de la manche de Cap Serein** · Prototype 0.8.0 · 1 920 × 1 080
 
-Dans Sillage, vous dirigez une écurie de monoplaces depuis votre navigateur. Du premier message du lundi aux derniers tours du Grand Prix, chaque décision engage votre équipe. Qui cédera sa place à la réserviste vendredi ? Quel aileron mérite le budget de la semaine ? Si la pluie arrive, à quel tour rappeler votre deuxième voiture ?
+Décompressez l’archive, ouvrez le dossier **galerie**, puis double-cliquez sur **index.html**. La galerie et le diaporama fonctionnent sans connexion. Les images d’origine sont dans **galerie/Captures** et l’affiche du film dans **galerie/Affiche.jpg**.
 
-Ce dépôt rassemble les images et les films de présentation du jeu en développement. La démonstration a été réalisée sur le prototype local 0.8.0.
+[Accéder à la vitrine de Sillage et aux vidéos](https://github.com/AstrowareConception/Sillage)
