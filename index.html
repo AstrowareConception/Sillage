@@ -120,6 +120,8 @@ footer a{gap:8px}
 footer svg{width:17px;transform:rotate(-90deg)}
 #teaser{margin-top:14px;max-width:70ch;text-wrap:pretty;color:#e1ebee}
 .playGame{display:inline-flex;margin-top:18px;min-height:44px;font:16px Gras;gap:14px;padding:12px 18px;border-radius:4px}
+.watchLinks{gap:12px 21px;margin-top:18px}.watchLinks .playGame{margin:0}
+#youtube{font:15px Gras;color:var(--mint);padding:10px 0}#youtube:hover{color:white}
 .playGame span{font:18px/1 Texte}
 .controls{grid-template-columns:1fr}
 .controls button{display:flex;gap:6px;align-items:center;text-align:left;justify-content:space-between;padding:12px}
@@ -197,7 +199,8 @@ footer svg{width:17px;transform:rotate(-90deg)}
 <div class="screen"><div class="left"><video controls playsinline preload="none" width="1280" height="720" poster="films/affiches/Sillage_La_sixieme_place.jpg" src="films/Sillage_La_sixieme_place.mp4" aria-label="La sixième place"><a href="films/Sillage_La_sixieme_place.mp4">Télécharger La sixième place</a></video>
 <div class="info"><div><h3 id="now" aria-live="polite">La sixième place</h3><p id="subtitle">Trois saisons · 06:42 · HD</p></div><a id="download" href="films/Sillage_La_sixieme_place.mp4" download><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> Télécharger le MP4</a></div>
 <p id="teaser">Iria va gagner le Grand Prix. À deux virages de l’arrivée, son écurie est pourtant en train de perdre le championnat. Tout repose sur la seconde voiture.</p>
-<a class="cta playGame" href="https://sillage-motorsport.com/#inscription">Créer mon écurie <span aria-hidden="true">→</span></a>
+<div class="inline watchLinks"><a class="cta playGame" href="https://sillage-motorsport.com/#inscription">Créer mon écurie <span aria-hidden="true">→</span></a>
+<a id="youtube" href="https://youtu.be/4q2e-c3NY68" target="_blank" rel="noopener noreferrer">Voir en Full HD sur YouTube ↗</a></div>
 <p id="error" hidden>Lecture indisponible. Vous pouvez télécharger le MP4 pour le regarder sur votre appareil.</p></div>
 <div class="lineup">
 <div class="controls" role="group" aria-label="Choisir une vidéo">
@@ -242,6 +245,8 @@ const summaries=[
  'Sept jours à Cap Serein. Confier les essais à Runa, régler les voitures et éviter que les deux pilotes rentrent au stand ensemble.',
  document.getElementById('teaser').textContent
 ];
+const youtubeIds={0:'bMnITgg8764',1:'lUuM0O51_P0',9:'4q2e-c3NY68'};
+const starts=[0,0,0,74,139,202,280,371,446,0,0,21,102,137,205,254,302,371,390];
 let active=9,group=-1;
 function showChapters(film){
  if(group===film)return;
@@ -281,6 +286,9 @@ function select(i,play,seek=0){
  document.querySelector('#subtitle').textContent=[kind,i>=2&&i<=8?notes[i-2]:'',clock,chapter?'Full HD':'HD'].filter(Boolean).join(' · ');
  document.querySelector('#teaser').textContent=summaries[film===9?2:film];
  document.querySelector('#download').href='films/'+path;
+ const youtube=document.querySelector('#youtube'),offset=seek||starts[i];
+ youtube.href='https://youtu.be/'+youtubeIds[film]+(offset?'?t='+Math.floor(offset):'');
+ youtube.textContent=(film===9?'Voir en Full HD sur YouTube':'Voir sur YouTube')+' ↗';
  if(play)v.play().catch(err=>{if(err.name!=='AbortError'&&err.name!=='NotAllowedError')document.querySelector('#error').hidden=false});
 }
 function fromLink(){
