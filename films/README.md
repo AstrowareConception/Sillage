@@ -4,25 +4,27 @@
 
 # La sixième place
 
-[![Sillage Motorsport — La sixième place, trois saisons chez Écluse Noire](affiches/Sillage_La_sixieme_place.jpg)](https://astrowareconception.github.io/Sillage/films/Sillage_La_sixieme_place.mp4)
+[![Sillage Motorsport — La sixième place, trois saisons chez Écluse Noire](affiches/Sillage_La_sixieme_place.jpg)](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/Sillage_La_sixieme_place.mp4)
 
-**[Voir le film](https://astrowareconception.github.io/Sillage/films/Sillage_La_sixieme_place.mp4)** · [Télécharger le MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/Sillage_La_sixieme_place.mp4) · 6 min 42 · 720p · 12,3 Mo · [Créer mon écurie](https://sillage-motorsport.com/#inscription)
+**[Télécharger le film complet](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/Sillage_La_sixieme_place.mp4)** · 6 min 42 · 720p · 12,3 Mo · [Créer mon écurie](https://sillage-motorsport.com/#inscription)
 
 Iria va gagner le Grand Prix. Pourtant, à deux virages de l’arrivée, Écluse Noire est en train de perdre le championnat. Tout repose sur la seconde voiture. Au début de la première saison, sa pilote n’avait même pas de baquet.
 
 ## Les neuf chapitres en Full HD
 
+Le minutage indique où retrouver chaque scène dans le film. La dernière colonne permet de télécharger les extraits séparément en 1 920 × 1 080, à 24 images par seconde.
+
 | Début | Dans le film | Extrait 1080p |
 | ---: | --- | ---: |
-| [00:00](https://astrowareconception.github.io/Sillage/films/Sillage_La_sixieme_place.mp4#t=0) | La dernière chance d’Écluse Noire | [0:21 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/01_Le_dernier_virage.mp4) |
-| [00:21](https://astrowareconception.github.io/Sillage/films/Sillage_La_sixieme_place.mp4#t=21) | **Saison 1 · La promesse** · Des essais au drapeau rouge du Marais d’Orbe | [1:21 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/02_La_promesse.mp4) |
-| [01:42](https://astrowareconception.github.io/Sillage/films/Sillage_La_sixieme_place.mp4#t=102) | Le journal du dimanche et l’offre du recruteur | [0:35 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/03_Le_journal.mp4) |
-| [02:17](https://astrowareconception.github.io/Sillage/films/Sillage_La_sixieme_place.mp4#t=137) | Comment financer la soufflerie et la R&D ? | [1:08 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/04_La_soufflerie.mp4) |
-| [03:25](https://astrowareconception.github.io/Sillage/films/Sillage_La_sixieme_place.mp4#t=205) | **Saison 2 · Le pari** · Une nouvelle titulaire et deux stratégies pour un seul stand | [0:49 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/05_Le_pari.mp4) |
-| [04:14](https://astrowareconception.github.io/Sillage/films/Sillage_La_sixieme_place.mp4#t=254) | Les pronostics en tribune et la course à la montée | [0:48 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/06_Le_podium.mp4) |
-| [05:02](https://astrowareconception.github.io/Sillage/films/Sillage_La_sixieme_place.mp4#t=302) | **Saison 3 · Le dernier tour** · La finale de Nationale à l’Anneau de Silex | [1:09 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/07_Le_dernier_tour.mp4) |
-| [06:11](https://astrowareconception.github.io/Sillage/films/Sillage_La_sixieme_place.mp4#t=371) | Les deux unes du musée | [0:19 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/08_Le_musee.mp4) |
-| [06:30](https://astrowareconception.github.io/Sillage/films/Sillage_La_sixieme_place.mp4#t=390) | Créer son écurie | [0:12 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/09_Creer_son_ecurie.mp4) |
+| 00:00 | Le dernier virage d’Écluse Noire | [0:21 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/01_Le_dernier_virage.mp4) |
+| 00:21 | **Saison 1 · La promesse** · Des essais au drapeau rouge du Marais d’Orbe | [1:21 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/02_La_promesse.mp4) |
+| 01:42 | Le journal du dimanche et l’offre du recruteur | [0:35 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/03_Le_journal.mp4) |
+| 02:17 | Comment financer la soufflerie et la R&D ? | [1:08 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/04_La_soufflerie.mp4) |
+| 03:25 | **Saison 2 · Le pari** · Une nouvelle titulaire et deux stratégies pour un seul stand | [0:49 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/05_Le_pari.mp4) |
+| 04:14 | Les pronostics en tribune et la course à la montée | [0:48 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/06_Le_podium.mp4) |
+| 05:02 | **Saison 3 · Le dernier tour** · La finale de Nationale à l’Anneau de Silex | [1:09 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/07_Le_dernier_tour.mp4) |
+| 06:11 | Les deux unes du musée | [0:19 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/08_Le_musee.mp4) |
+| 06:30 | Créer son écurie | [0:12 · MP4](https://github.com/AstrowareConception/Sillage/raw/refs/heads/main/films/sixieme-place/09_Creer_son_ecurie.mp4) |
 
 Récit scénarisé à partir d’une partie de démonstration de Sillage Motorsport 0.130.0. Les captures du jeu alternent avec des classements, des tracés animés et des unes reconstituées pour le film. Narration écrite en français, musique originale et bruitages, sans voix off.
 
